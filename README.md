@@ -1,3 +1,11 @@
+> **🗄 Репозиторий в архиве с 04.12.2026.** Ролевая модель PO-консультанта не развивается с 19.10.2026; PO-агенты команд живут в Hermes.
+>
+> **Куда смотреть теперь:**
+> - [poh-hermes-bridge](https://github.com/po-helper-org/poh-hermes-bridge) `deploy/teams.json` — PO-агенты команд
+> - [poh-cortex](https://github.com/po-helper-org/poh-cortex) — Кортекс
+>
+> Реестр архивных репозиториев и причин — server-infra `docs/REPOSITORIES.md`, раздел «Архив».
+
 # PO Agent
 
 Ролевая модель AI-консультанта для живого Product Owner.
